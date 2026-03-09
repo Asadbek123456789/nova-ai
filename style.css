@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+body { font-family: 'Plus Jakarta Sans', sans-serif; }
+.scrollbar-hide::-webkit-scrollbar { display: none; }
+
+.history-item { position: relative; transition: all 0.2s ease; border: 1px solid transparent; }
+.history-item.active { background: rgba(37, 99, 235, 0.15); border-color: rgba(37, 99, 235, 0.3); color: white; }
+
+.ai-bubble { 
+    background: rgba(17, 24, 39, 0.8); 
+    border: 1px solid rgba(255,255,255,0.05); 
+    padding: 1.5rem; 
+    border-radius: 1.5rem; 
+    border-top-left-radius: 0; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.user-bubble { 
+    background: linear-gradient(135deg, #2563eb, #1d4ed8); 
+    padding: 1.2rem; 
+    border-radius: 1.5rem; 
+    border-top-right-radius: 0; 
+}
+
+.animate-msg { animation: fadeInUp 0.4s ease-out forwards; }
+@keyframes fadeInUp { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+
+.dropdown-menu {
+    position: absolute; right: 10px; top: 40px; background: #1f2937; border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px; z-index: 100; box-shadow: 0 20px 50px rgba(0,0,0,0.5); width: 150px;
+}
